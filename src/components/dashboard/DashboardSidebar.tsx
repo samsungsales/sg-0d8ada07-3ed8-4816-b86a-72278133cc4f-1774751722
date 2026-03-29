@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { useRouter } from "next/router";
-import { X, LayoutDashboard, Package, Image, Tag, ShoppingCart, CreditCard, ShoppingBag, TrendingUp, Truck } from "lucide-react";
+import { X, LayoutDashboard, Package, Image, Tag, ShoppingCart, CreditCard, ShoppingBag, TrendingUp, Truck, Settings } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -20,6 +20,7 @@ const navigation = [
   { name: "Abandoned Carts", href: "/abandoned-carts", icon: ShoppingBag },
   { name: "Order Sync", href: "/order-sync", icon: TrendingUp },
   { name: "Delivery Partners", href: "/delivery-partners", icon: Truck },
+  { name: "Settings", href: "/settings", icon: Settings },
 ];
 
 export function DashboardSidebar({ isOpen, onClose }: DashboardSidebarProps) {
