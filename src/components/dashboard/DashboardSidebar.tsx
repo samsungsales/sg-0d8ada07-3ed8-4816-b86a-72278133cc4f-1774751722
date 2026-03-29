@@ -16,6 +16,7 @@ const navigation = [
   { name: "Coupons", href: "/coupons", icon: Tag },
   { name: "Orders", href: "/orders", icon: ShoppingCart },
   { name: "Payments", href: "/payments", icon: CreditCard },
+  { name: "Payment Gateway", href: "/payment-gateway", icon: CreditCard },
   { name: "Abandoned Carts", href: "/abandoned-carts", icon: ShoppingBag },
   { name: "Order Sync", href: "/order-sync", icon: TrendingUp },
   { name: "Delivery Partners", href: "/delivery-partners", icon: Truck },
