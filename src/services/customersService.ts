@@ -1,11 +1,7 @@
-<![CDATA[
 import { supabase } from "@/integrations/supabase/client";
-import type { Tables, TablesInse
-...
-lse,
-    error: null
-  };
-}
-]]>
 
-[Tool result trimmed: kept first 100 chars and last 100 chars of 3165 chars.]
+export const customersService = {
+  async getCustomers() {
+    return await supabase.from("customers").select("*");
+  }
+};

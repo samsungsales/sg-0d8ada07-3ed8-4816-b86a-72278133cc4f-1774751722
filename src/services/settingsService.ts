@@ -1,11 +1,7 @@
-<![CDATA[
 import { supabase } from "@/integrations/supabase/client";
-import type { Tables, TablesInse
-...
-se,
-    error: null
-  };
-}
-]]>
 
-[Tool result trimmed: kept first 100 chars and last 100 chars of 4863 chars.]
+export const settingsService = {
+  async getSettings() {
+    return await supabase.from("notification_settings").select("*").single();
+  }
+};
